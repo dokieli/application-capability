@@ -229,7 +229,7 @@ content:counter(appendix, upper-alpha) "." counter(sub-appendix) "\00a0";
       <article about="">
         <div class="head">
           <h1 property="schema:name">Application Capability</h1>
-          <p id="w3c-state"><a href="https://www.w3.org/standards/types/#reports" rel="rdf:type">Draft Community Group Report</a>, <time datetime="2026-10-24T00:00:00Z">24 October 2026</time></p>
+          <p id="w3c-state"><a href="https://www.w3.org/standards/types/#reports" rel="rdf:type">Draft Community Group Report</a>, <time datetime="2026-12-27T00:00:00Z">27 December 2026</time></p>
           <details open="">
             <summary>More details about this document</summary>
             <dl id="document-identifier">
@@ -255,7 +255,7 @@ content:counter(appendix, upper-alpha) "." counter(sub-appendix) "\00a0";
             </dl>
             <dl id="document-modified">
               <dt>Modified</dt>
-              <dd><time content="2026-10-24T09:17:31.246Z" datatype="xsd:dateTime" datetime="2026-10-24T09:17:31.246Z" property="schema:dateModified">2026-10-24</time></dd>
+              <dd><time content="2026-12-27T18:33:55.063Z" datatype="xsd:dateTime" datetime="2026-12-27T18:33:55.063Z" property="schema:dateModified">2026-12-27</time></dd>
             </dl>
             <dl id="document-feedback">
               <dt>Feedback</dt>
@@ -690,7 +690,7 @@ content:counter(appendix, upper-alpha) "." counter(sub-appendix) "\00a0";
     "open": {"@id": "https://www.w3.org/ns/ac#open", "@type": "@id"},
     "output": "https://www.w3.org/ns/ac#output",
     "property": {"@id": "http://www.w3.org/ns/hydra/core#property", "@type": "@id"},
-    "proxy": {"@id": "https://www.w3.org/ns/ac#proxy", "@type": "@id"},
+    "proxy": {"@id": "https://www.w3.org/ns/ac#proxy"},
     "Reject": "https://www.w3.org/ns/activitystreams#Reject",
     "Request": "https://www.w3.org/ns/ac#Request",
     "Requirement": "https://www.w3.org/ns/ac#Requirement",
@@ -1227,7 +1227,7 @@ https://app.example/#t=30,60</code></pre>
                     <dt><dfn id="variable-login"><code>login</code></dfn></dt>
                     <dd>The IRI of a user profile (e.g. a WebID) identifying who to authenticate as. This is a hint, not authentication: the application remains responsible for authenticating the user.</dd>
                     <dt><dfn id="variable-proxy"><code>proxy</code></dfn></dt>
-                    <dd>The URL of a proxy through which the application is intended to route network requests. This variable has no effect on its own. When present alongside <code>open</code> or other variables that involve fetching a resource, the application uses the proxy URL for those requests.</dd>
+                    <dd>A URI Template [<cite><a class="bibref" href="#bib-rfc6570">RFC6570</a></cite>] for a proxy the application uses to fetch resources. This variable has no effect on its own. When present alongside <code>open</code> or other variables that involve fetching a resource, the application expands the template with the URI of the resource it needs to reach and dereferences the result.</dd>
                   </dl>
                   <p>Applications can use properties beyond those defined here, referenced by their own variable names, as described in <a href="#invocation-extension" rel="rdfs:seeAlso">Invocation Extension</a>.</p>
                 </div>
